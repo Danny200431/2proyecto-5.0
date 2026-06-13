@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Colombia 5.0 — Hackear la Realidad</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#inicio">Colombia 5.0</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#conferencias">Conferencias</a></li>
+    <li><a href="#galeria">Galería</a></li>
+    <li><a href="#glosario">Glosario</a></li>
+    <li><a href="#etica" class="pill">Ética</a></li>
+    <li><a href="#autor">Autor</a></li>
+    <button class="nav-lang" onclick="toggleLang()" id="langBtn">EN</button>
+  </ul>
+  <button class="nav-hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="inicio">
+  <div class="hero-grid"></div>
+  <span class="hero-tag">// Colombia 5.0 — Tecnologías Emergentes</span>
+  <h1 class="hero-title">Hackear la <span class="accent">Realidad</span></h1>
+  <p class="hero-subtitle">Cómo se manipula la información en internet, el cibercrimen en Colombia y la batalla entre pedagogía y desinformación.</p>
+  <div class="hero-gallery">
+    <img src="foto1.jpeg" class="big" alt="Entrada Colombia 5.0 Experiencia Tech" onclick="openLb(0)"/>
+    <img src="foto2.jpeg" alt="Pantalla conferencistas" onclick="openLb(1)"/>
+    <img src="foto7.jpeg" alt="Letras Co 5.0 con robot" onclick="openLb(6)"/>
+    <img src="foto6.jpeg" alt="Pedagogía vs Desinformación slide" onclick="openLb(5)"/>
+    <img src="foto4.jpeg" alt="Robot Pepper en el evento" onclick="openLb(3)"/>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- CONFERENCISTAS -->
+<section id="conferencias">
+  <div class="section-inner">
+    <span class="section-eyebrow">// Conferencistas</span>
+    <h2 class="section-title">Los expertos en escena</h2>
+    <p class="section-desc">Dos voces del mundo de la ciberseguridad y el periodismo digital se unieron para desmitificar cómo opera el crimen en la red.</p>
+
+    <div class="speakers-grid">
+      <div class="speaker-card">
+        <img src="foto3.jpeg" class="speaker-photo" alt="Oscar Stiven Mayorga en escena"/>
+        <div class="speaker-name">Oscar Stiven Mayorga Villarraga</div>
+        <div class="speaker-role">CTO · Hacketix Corp</div>
+        <p class="speaker-bio">Experto en ciberseguridad ofensiva y defensiva con más de 10 años de experiencia. Ha liderado proyectos de red teaming para empresas del sector financiero, energético y gubernamental en Colombia. Certificado en CEH, OSCP y CISSP. Explica cómo las organizaciones construyen una cultura real de seguridad desde adentro, no solo desde la tecnología.</p>
+        <div class="speaker-tags">
+          <span class="tag">Red Team</span>
+          <span class="tag">CVE</span>
+          <span class="tag">OSCP</span>
+          <span class="tag">Pentest</span>
+          <span class="tag">Ransomware</span>
+        </div>
+      </div>
+      <div class="speaker-card">
+        <img src="foto5.jpeg" class="speaker-photo" alt="Alan Beltrán y Oscar en escena"/>
+        <div class="speaker-name">Alan Beltrán</div>
+        <div class="speaker-role">Periodista · Radionica</div>
+        <p class="speaker-bio">Periodista especializado en tecnología, medios digitales y desinformación. Lleva más de 8 años cubriendo el impacto de la transformación digital en la sociedad colombiana. Moderó el diálogo aportando la perspectiva ciudadana: cómo la desinformación afecta a usuarios comunes y por qué la alfabetización mediática es urgente hoy.</p>
+        <div class="speaker-tags">
+          <span class="tag">Desinformación</span>
+          <span class="tag">Deepfakes</span>
+          <span class="tag">Algoritmos</span>
+          <span class="tag">Fact-checking</span>
+        </div>
+      </div>
+    </div>
+
+    <span class="section-eyebrow">// Temas abordados</span>
+    <h2 class="section-title" style="margin-bottom:2rem">¿De qué trató?</h2>
+    <div class="topics-grid">
+      <div class="topic-card">
+        <div class="topic-title">Cibercrimen en Colombia</div>
+        <p class="topic-desc">Panorama actual de ataques, actores maliciosos y sectores más afectados. Datos del CSIRT y la Fiscalía General.</p>
+      </div>
+      <div class="topic-card">
+        <div class="topic-title">Hacking en la empresa</div>
+        <p class="topic-desc">Cómo un hacker ético opera: red teaming, CVEs, pentesting y gestión de vulnerabilidades dentro de una organización.</p>
+      </div>
+      <div class="topic-card">
+        <div class="topic-title">Manipulación de información</div>
+        <p class="topic-desc">Técnicas para alterar lo que ves en internet: deepfakes, phishing, ingeniería social y granjas de bots.</p>
+      </div>
+      <div class="topic-card">
+        <div class="topic-title">Pedagogía vs. Desinformación</div>
+        <p class="topic-desc">Por qué la educación digital es la primera línea de defensa. Iniciativas colombianas de alfabetización mediática.</p>
+      </div>
+      <div class="topic-card">
+        <div class="topic-title">Malware y ataques comunes</div>
+        <p class="topic-desc">Ransomware, spyware, troyanos y vectores de ataque más frecuentes en entornos corporativos colombianos.</p>
+      </div>
+      <div class="topic-card">
+        <div class="topic-title">Cultura de seguridad</div>
+        <p class="topic-desc">Cómo Hacketix construye conciencia interna: simulaciones de phishing, entrenamientos y métricas de comportamiento.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:4rem">
+      <span class="section-eyebrow">// Desarrollo de la conferencia</span>
+      <h2 class="section-title" style="margin-bottom:2rem">Cómo fluyó el evento</h2>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-num">01 — Apertura</span>
+          <div class="tl-title">¿Qué es hackear la realidad?</div>
+          <span class="tl-subtitle">Minutos 0–10</span>
+          <p class="tl-text">Oscar introdujo el concepto de que cualquier sistema —digital o humano— puede ser explotado si no se comprende su funcionamiento. Desde contraseñas débiles hasta sesgos cognitivos, el "hackeo" va mucho más allá de la pantalla.</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-num">02 — Contexto</span>
+          <div class="tl-title">Cibercrimen en Colombia: cifras reales</div>
+          <span class="tl-subtitle">Minutos 10–30</span>
+          <p class="tl-text">Se presentaron estadísticas del CSIRT Colombia sobre incidentes reportados: más de 54.000 casos en 2023, con el ransomware y el phishing como vectores predominantes. Los sectores financiero, salud y educación fueron los más afectados.</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-num">03 — Núcleo</span>
+          <div class="tl-title">El hacker dentro de la empresa</div>
+          <span class="tl-subtitle">Minutos 30–55</span>
+          <p class="tl-text">Explicación del rol del hacker ético: cómo Hacketix Corp trabaja con organizaciones para encontrar sus puntos débiles antes que los atacantes. Se mostraron casos reales anonimizados de empresas colombianas vulneradas por errores humanos básicos.</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-num">04 — Debate</span>
+          <div class="tl-title">Pedagogía vs. Desinformación</div>
+          <span class="tl-subtitle">Minutos 55–75</span>
+          <p class="tl-text">Alan Beltrán aportó la perspectiva mediática: cómo los ciudadanos pueden identificar noticias falsas, protegerse de la manipulación algorítmica y por qué compartir sin verificar es hoy el mayor vector de daño social.</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-num">05 — Cierre</span>
+          <div class="tl-title">Recomendaciones prácticas</div>
+          <span class="tl-subtitle">Minutos 75–90</span>
+          <p class="tl-text">Consejos concretos: higiene digital, gestión de contraseñas con gestores como Bitwarden, autenticación multifactor, verificación de fuentes y cómo reportar incidentes ante el CSIRT Colombia o la Fiscalía.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:rgba(0,229,160,0.05); border:1px solid rgba(0,229,160,0.2); border-radius:16px; padding:2.5rem; text-align:center; max-width:760px; margin:0 auto;">
+      <p style="font-size:1.1rem; font-weight:500; line-height:1.7; color:rgba(255,255,255,0.85);">"La ciberseguridad no es solo un problema técnico: es un problema cultural. Mientras las organizaciones no entiendan que sus empleados son tanto el eslabón más débil como la mejor defensa, ningún firewall será suficiente."</p>
+      <p style="font-size:0.8rem; color:var(--green); font-family:var(--mono); margin-top:1rem; letter-spacing:0.05em;">— Colombia 5.0, 2024</p>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- GALERIA -->
+<section id="galeria">
+  <div class="section-inner">
+    <span class="section-eyebrow">// Galería del evento</span>
+    <h2 class="section-title">Momentos de Colombia 5.0</h2>
+    <p class="section-desc">Imágenes tomadas durante el evento en Bogotá. Haz clic en cualquier foto para ampliarla.</p>
+    <div class="photo-grid">
+      <img src="foto1.jpeg" class="wide" alt="Entrada Experiencia Tech Zona Gammer" onclick="openLb(0)"/>
+      <img src="foto2.jpeg" alt="Pantalla con conferencistas" onclick="openLb(1)"/>
+      <img src="foto3.jpeg" alt="Oscar y Alan en el escenario" onclick="openLb(2)"/>
+      <img src="foto4.jpeg" alt="Robot Pepper en exposición" onclick="openLb(3)"/>
+      <img src="foto5.jpeg" alt="Sticker holográfico Hacketix CVE" onclick="openLb(4)"/>
+      <img src="foto6.jpeg" alt="Slide Pedagogía vs Desinformación" onclick="openLb(5)"/>
+      <img src="foto7.jpeg" alt="Letras Co 5.0 exterior" onclick="openLb(6)"/>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLbOutside(event)">
+  <button class="lb-close" onclick="closeLb()">&#10005;</button>
+  <button class="lb-prev" onclick="lbStep(-1)">&#8592;</button>
+  <img id="lbImg" src="" alt=""/>
+  <button class="lb-next" onclick="lbStep(1)">&#8594;</button>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- GLOSARIO -->
+<section id="glosario">
+  <div class="section-inner">
+    <span class="section-eyebrow">// Glosario</span>
+    <h2 class="section-title">Términos clave</h2>
+    <p class="section-desc">Conceptos esenciales del mundo de la ciberseguridad y la desinformación.</p>
+    <div class="glosario-search">
+      <input type="text" id="glSearch" placeholder="Buscar término..." oninput="filterGlosario()"/>
+    </div>
+    <div class="glosario-filter">
+      <button class="filter-btn active" onclick="setFilter('todos',this)">Todos</button>
+      <button class="filter-btn" onclick="setFilter('ataque',this)">Ataques</button>
+      <button class="filter-btn" onclick="setFilter('defensa',this)">Defensa</button>
+      <button class="filter-btn" onclick="setFilter('social',this)">Desinformación</button>
+      <button class="filter-btn" onclick="setFilter('legal',this)">Legal</button>
+    </div>
+    <div class="glosario-grid" id="glosarioGrid"></div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ETICA -->
+<section id="etica">
+  <div class="section-inner">
+    <div class="etica-header">
+      <span class="section-eyebrow">// Ética</span>
+      <h2 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem)">Referencia Ética</h2>
+      <p class="section-desc" style="margin:0 auto">La tecnología es neutral. Quien la dirige decide si protege o daña. Estas son las bases éticas que guían a los profesionales responsables.</p>
+    </div>
+
+    <span class="section-eyebrow" style="margin-bottom:1rem">Principios fundamentales</span>
+    <div class="etica-principles">
+      <div class="principle-card">
+        <span class="principle-num">01 / PRINCIPIO</span>
+        <div class="principle-title">Consentimiento informado</div>
+        <p class="principle-text">Ninguna prueba de seguridad, recopilación de datos ni análisis debe realizarse sin el conocimiento y autorización explícita del propietario del sistema. El hacking ético comienza y termina con un contrato firmado.</p>
+        <div class="principle-example">Caso real: Un pentester que accede a sistemas sin contrato firmado comete el mismo delito que un atacante, independientemente de sus intenciones. Ley 1273 de Colombia.</div>
+      </div>
+      <div class="principle-card">
+        <span class="principle-num">02 / PRINCIPIO</span>
+        <div class="principle-title">Proporcionalidad del daño</div>
+        <p class="principle-text">Las técnicas ofensivas deben ser proporcionales al objetivo de la prueba. Explotar una vulnerabilidad más allá de lo necesario para demostrarla constituye una violación ética, aunque sea con fines educativos.</p>
+        <div class="principle-example">Regla de oro: Si puedes demostrar el hallazgo con un impacto menor, úsalo. La demostración de poder no es el objetivo; la mejora de la seguridad sí lo es.</div>
+      </div>
+      <div class="principle-card">
+        <span class="principle-num">03 / PRINCIPIO</span>
+        <div class="principle-title">Divulgación responsable</div>
+        <p class="principle-text">Los hallazgos de vulnerabilidades deben reportarse primero al afectado, con un plazo razonable (90 días es el estándar de Google Project Zero) antes de cualquier divulgación pública. Esta práctica se llama Responsible Disclosure.</p>
+        <div class="principle-example">Política de Hacketix: Todas las vulnerabilidades encontradas se entregan en informe cifrado al cliente, con severidad CVSS y recomendación de remediación. Nunca se publican sin consentimiento.</div>
+      </div>
+      <div class="principle-card">
+        <span class="principle-num">04 / PRINCIPIO</span>
+        <div class="principle-title">Veracidad de la información</div>
+        <p class="principle-text">En la era de los deepfakes y la IA generativa, el periodista y el ciudadano tienen la responsabilidad de verificar antes de compartir. La desinformación tiene costos humanos reales en salud pública, democracia y seguridad.</p>
+        <div class="principle-example">Herramientas de verificación: Google Reverse Image Search, InVID, TinEye, AFP Factual y ColombiaCheck.com para noticias locales.</div>
+      </div>
+      <div class="principle-card">
+        <span class="principle-num">05 / PRINCIPIO</span>
+        <div class="principle-title">Inclusión digital</div>
+        <p class="principle-text">La alfabetización digital no puede ser privilegio de pocos. La seguridad real de una sociedad depende de que todos sus miembros entiendan los riesgos básicos y sepan cómo protegerse en el entorno digital.</p>
+        <div class="principle-example">Colombia 5.0 es exactamente este esfuerzo: llevar el conocimiento técnico al lenguaje cotidiano, para que cualquier ciudadano pueda defenderse en el mundo digital.</div>
+      </div>
+      <div class="principle-card">
+        <span class="principle-num">06 / PRINCIPIO</span>
+        <div class="principle-title">No maleficencia tecnológica</div>
+        <p class="principle-text">El conocimiento técnico conlleva responsabilidad. Quien sabe cómo vulnerar un sistema tiene la obligación moral de no hacerlo sin autorización. Esta es la línea que separa al hacker ético del cibercriminal: no la habilidad, sino la intención.</p>
+        <div class="principle-example">El código de ética de (ISC)² establece que cualquier profesional certificado que use sus conocimientos para causar daño debe ser expulsado de la certificación y puede enfrentar cargos penales.</div>
+      </div>
+    </div>
+
+    <div class="legal-box">
+      <h3>Marco legal en Colombia</h3>
+      <div class="legal-items">
+        <div class="legal-item">
+          <div class="legal-item-icon">📋</div>
+          <div>
+            <div class="legal-item-title">Ley 1273 de 2009</div>
+            <p class="legal-item-desc">Ley de delitos informáticos. Tipifica acceso abusivo a sistemas, obstaculización de sistemas informáticos, interceptación ilegal de datos y daño de datos. Penas de 48 a 96 meses de prisión.</p>
+          </div>
+        </div>
+        <div class="legal-item">
+          <div class="legal-item-icon">🔐</div>
+          <div>
+            <div class="legal-item-title">Ley 1581 de 2012</div>
+            <p class="legal-item-desc">Ley de Habeas Data y Protección de Datos Personales. Regula el tratamiento de datos personales y establece sanciones por violaciones a la privacidad.</p>
+          </div>
+        </div>
+        <div class="legal-item">
+          <div class="legal-item-icon">🏛️</div>
+          <div>
+            <div class="legal-item-title">CONPES 3995 de 2020</div>
+            <p class="legal-item-desc">Política Nacional de Confianza y Seguridad Digital. Establece la hoja de ruta de Colombia para construir capacidades nacionales en ciberseguridad.</p>
+          </div>
+        </div>
+        <div class="legal-item">
+          <div class="legal-item-icon">🚔</div>
+          <div>
+            <div class="legal-item-title">CSIRT Colombia</div>
+            <p class="legal-item-desc">Centro de Respuesta a Incidentes de Seguridad Informática del Gobierno Nacional. Punto de reporte y coordinación de incidentes que afectan infraestructura crítica del Estado.</p>
+          </div>
+        </div>
+        <div class="legal-item">
+          <div class="legal-item-icon">📡</div>
+          <div>
+            <div class="legal-item-title">Decreto 1704 de 2012</div>
+            <p class="legal-item-desc">Regula la interceptación legal de comunicaciones y las obligaciones de los proveedores de servicios de internet ante solicitudes de las autoridades.</p>
+          </div>
+        </div>
+        <div class="legal-item">
+          <div class="legal-item-icon">🌐</div>
+          <div>
+            <div class="legal-item-title">ISO/IEC 27001</div>
+            <p class="legal-item-desc">Estándar internacional para sistemas de gestión de seguridad de la información. Cada vez más exigido como requisito en contratos con el Estado colombiano.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dilemma-box">
+      <h3>Dilemas éticos: ¿Qué harías tú?</h3>
+      <p class="subtitle">Explora situaciones reales del mundo de la ciberseguridad y el periodismo digital. No hay respuestas perfectas, pero sí hay mejores decisiones.</p>
+      <div class="dilemma-nav">
+        <button class="dilemma-btn active" onclick="showDilemma(0,this)">Dilema 1</button>
+        <button class="dilemma-btn" onclick="showDilemma(1,this)">Dilema 2</button>
+        <button class="dilemma-btn" onclick="showDilemma(2,this)">Dilema 3</button>
+        <button class="dilemma-btn" onclick="showDilemma(3,this)">Dilema 4</button>
+      </div>
+      <div id="dilemmaContainer"></div>
+    </div>
+
+    <div style="background:linear-gradient(135deg,rgba(75,0,130,0.3),rgba(0,229,160,0.05)); border:1px solid rgba(0,229,160,0.2); border-radius:16px; padding:2.5rem; text-align:center; max-width:760px; margin:0 auto;">
+      <p style="font-size:1rem; color:rgba(255,255,255,0.8); line-height:1.8; margin-bottom:1rem;">"En el mundo digital, la ética no es una restricción al trabajo técnico: es lo que le da sentido. Un sistema perfectamente seguro construido sobre mentiras y vigilancia es, en el fondo, el mayor ataque posible contra la dignidad humana."</p>
+      <p style="font-family:var(--mono); font-size:0.75rem; color:var(--green); letter-spacing:0.1em;">— Reflexión final · Colombia 5.0</p>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- AUTOR -->
+<section id="autor">
+  <div class="section-inner">
+    <div class="autor-card">
+      <div class="autor-avatar">👩‍💻</div>
+      <div class="autor-name">Danny Johana Heredia</div>
+      <div class="autor-title">// Estudiante · Documentadora · Colombia 5.0</div>
+      <p class="autor-bio">Este trabajo presenta las ideas principales de la conferencia Colombia 5.0 y la importancia de generar una cultura digital inclusiva. La documentación busca acercar los conceptos técnicos de la ciberseguridad a todos los públicos, porque la seguridad digital es un derecho, no un privilegio.</p>
+      <div class="autor-links">
+        <a class="btn btn-primary" href="https://github.com/Danny200431" target="_blank">GitHub</a>
+        <a class="btn btn-outline" href="#inicio">Volver al inicio</a>
+      </div>
+      <div class="hashtags">
+        <span class="hashtag">#Colombia5punto0</span>
+        <span class="hashtag">#Hacketix</span>
+        <span class="hashtag">#CibercrimenCO</span>
+        <span class="hashtag">#HackingÉtico</span>
+        <span class="hashtag">#Desinformacion</span>
+        <span class="hashtag">#TecnologiasEmergentes</span>
+        <span class="hashtag">#Radionica</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-logo">Colombia 5.0 — Hackear la Realidad</span>
+  <p class="footer-text">Autor</p>
+</footer>
+
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
